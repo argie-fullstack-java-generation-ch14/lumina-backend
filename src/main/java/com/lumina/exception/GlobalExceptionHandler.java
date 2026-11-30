@@ -6,6 +6,7 @@ import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;
+import org.springframework.security.core.AuthenticationException;
 import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
@@ -37,6 +38,13 @@ public class GlobalExceptionHandler {
   @ExceptionHandler(UnauthorizedException.class)
   public ResponseEntity<ApiError> unauthorized(UnauthorizedException ex) {
     return build(HttpStatus.UNAUTHORIZED, ex.getMessage(), List.of());
+  }
+
+  // Credenciales incorrectas al autenticar (login). Se captura aquí para no dejar
+  // que Spring Security lo traduzca al mensaje engañoso de "token faltante".
+  @ExceptionHandler(AuthenticationException.class)
+  public ResponseEntity<ApiError> authentication(AuthenticationException ex) {
+    return build(HttpStatus.UNAUTHORIZED, "Credenciales incorrectas.", List.of());
   }
 
   // Falló una validación del @Valid (por ejemplo, un correo mal escrito)

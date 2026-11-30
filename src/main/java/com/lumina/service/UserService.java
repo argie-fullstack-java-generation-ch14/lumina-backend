@@ -1,12 +1,10 @@
 package com.lumina.service;
 
-import com.lumina.dto.request.LoginRequest;
 import com.lumina.dto.request.RegisterRequest;
 import com.lumina.dto.request.UpdateUserRequest;
 import com.lumina.dto.response.UserResponse;
 import com.lumina.exception.ConflictException;
 import com.lumina.exception.ResourceNotFoundException;
-import com.lumina.exception.UnauthorizedException;
 import com.lumina.model.AppUser;
 import com.lumina.model.Role;
 import com.lumina.repository.AppUserRepository;
@@ -49,20 +47,6 @@ public class UserService {
     user.setRole(customerRole);
 
     return UserResponse.from(users.save(user));
-  }
-
-  public UserResponse login(LoginRequest request) {
-    String email = request.email().trim().toLowerCase();
-
-    // el mensaje es el mismo si falla el correo o la contraseña, para no dar pistas
-    AppUser user = users.findByEmail(email)
-        .orElseThrow(() -> new UnauthorizedException("Correo o contraseña incorrectos."));
-
-    if (!passwordEncoder.matches(request.password(), user.getPasswordHash())) {
-      throw new UnauthorizedException("Correo o contraseña incorrectos.");
-    }
-
-    return UserResponse.from(user);
   }
 
   public List<UserResponse> findAll() {
