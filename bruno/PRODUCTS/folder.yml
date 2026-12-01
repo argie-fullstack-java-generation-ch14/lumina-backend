@@ -1,0 +1,8 @@
+info:
+  name: PRODUCTS
+  type: folder
+  seq: 3
+
+docs:
+  content: Endpoints de productos (`/api/productos`). Algunos requieren rol ADMIN.
+  type: text/markdown

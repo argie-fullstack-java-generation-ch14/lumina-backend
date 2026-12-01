@@ -1,0 +1,8 @@
+info:
+  name: AUTH
+  type: folder
+  seq: 1
+
+docs:
+  content: Endpoints de autenticación (`/api/login`).
+  type: text/markdown

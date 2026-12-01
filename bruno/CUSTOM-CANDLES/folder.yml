@@ -1,0 +1,8 @@
+info:
+  name: CUSTOM-CANDLES
+  type: folder
+  seq: 5
+
+docs:
+  content: Endpoints de velas personalizadas (`/api/velas-personalizadas`).
+  type: text/markdown

@@ -1,0 +1,8 @@
+info:
+  name: USERS
+  type: folder
+  seq: 2
+
+docs:
+  content: Endpoints de usuarios (`/api/usuarios`, `/api/registro`).
+  type: text/markdown

@@ -1,0 +1,8 @@
+info:
+  name: ORDERS
+  type: folder
+  seq: 4
+
+docs:
+  content: Endpoints de pedidos (`/api/pedidos`).
+  type: text/markdown
