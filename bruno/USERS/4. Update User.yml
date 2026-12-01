@@ -17,7 +17,8 @@ http:
       {
       //   "email": "{{clientEmail}}",
         "email": "nayis@test.com",
-        "fullName": "{{clientFullName}}",
+        "fullName": "Nayant Gonzalez",
+      //   "fullName": "{{clientFullName}}",
         "phone": "{{clientPhone}}"
       }
   auth:
