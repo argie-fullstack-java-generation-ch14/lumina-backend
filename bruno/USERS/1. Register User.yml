@@ -15,9 +15,11 @@ http:
     type: json
     data: |-
       {
-        "email": "{{clientEmail}}",
+      //   "email": "{{clientEmail}}",
+        "email": "naya@test.com",
         "password": "{{clientPassword}}",
-        "fullName": "{{clientFullName}}",
+        "fullName": "Nayant Gonzalez",
+      //   "fullName": "{{clientFullName}}",
         "phone": "{{clientPhone}}"
       }
 

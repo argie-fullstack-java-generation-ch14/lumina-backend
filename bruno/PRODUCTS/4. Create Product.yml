@@ -15,7 +15,7 @@ http:
     type: json
     data: |-
       {
-        "name": "Vela Aromática Lavanda",
+        "name": "Vela Aromática Lavanda GRANDE",
         "description": "Vela aromática con esencia de lavanda",
         "price": 15.99,
         "stock": 50,
