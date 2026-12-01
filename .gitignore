@@ -12,3 +12,4 @@ target/
 # Variables de entorno locales (no se suben)
 .env
 .env-prod
+.DS_Store
