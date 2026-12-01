@@ -1,0 +1,30 @@
+name: Local
+variables:
+  - name: baseUrl
+    value: http://localhost:8080
+  - name: userId
+    value: "2"
+  - name: productId
+    value: "29"
+  - name: slug
+    value: renacer
+  - name: usuarioId
+    value: "1"
+  - name: orderId
+    value: "1"
+  - name: customCandleId
+    value: "1"
+  - name: adminEmail
+    value: admin@lumina.com
+  - name: clientEmail
+    value: argierr@test.com
+  - name: clientFullName
+    value: Argie Rincón
+  - name: clientPhone
+    value: "3000000000"
+  - secret: true
+    name: authToken
+  - secret: true
+    name: adminPassword
+  - secret: true
+    name: clientPassword
