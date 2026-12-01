@@ -10,4 +10,5 @@ target/
 .settings/
 
 # Variables de entorno locales (no se suben)
+.env
 .env-prod
