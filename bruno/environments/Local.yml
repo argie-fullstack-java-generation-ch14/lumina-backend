@@ -3,21 +3,21 @@ variables:
   - name: baseUrl
     value: http://localhost:8080
   - name: userId
-    value: "2"
+    value: "6"
   - name: productId
-    value: "29"
+    value: "4"
   - name: slug
-    value: renacer
+    value: equilibrio
   - name: usuarioId
     value: "1"
   - name: orderId
-    value: "1"
+    value: "2"
   - name: customCandleId
     value: "1"
   - name: adminEmail
     value: admin@lumina.com
   - name: clientEmail
-    value: argierr@test.com
+    value: argier@test.com
   - name: clientFullName
     value: Argie Rincón
   - name: clientPhone
